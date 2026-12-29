@@ -1,0 +1,5 @@
+langgraph>=0.2
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.0
+redis>=5.0  # optional at runtime; in-memory fallback when REDIS_URL is unset
